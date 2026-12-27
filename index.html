@@ -1,30 +1,84 @@
 <!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0;url=happ://routing/onadd/eyJOYW1lIjoiRm90dXJWUE4iLCJHbG9iYWxQcm94eSI6InRydWUiLCJVc2VDaHVua0ZpbGVzIjoidHJ1ZSIsIlJlbW90ZURucyI6IjguOC44LjgiLCJEb21lc3RpY0RucyI6Ijc3Ljg4LjguOCIsIlJlbW90ZUROU1R5cGUiOiJEb0giLCJSZW1vdGVETlNEb21haW4iOiJodHRwczovLzguOC44LjgvZG5zLXF1ZXJ5IiwiUmVtb3RlRE5TSVAiOiI4LjguOC44IiwiRG9tZXN0aWNETlNUeXBlIjoiRG9IIiwiRG9tZXN0aWNETlNEb21haW4iOiJodHRwczovLzc3Ljg4LjguOC9kbnMtcXVlcnkiLCJEb21lc3RpY0ROU0lQIjoiNzcuODguOC44IiwiR2VvaXB1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9pcEAyMDI2MTAxODA3NTgvcmVsZWFzZS9nZW9pcC5kYXQiLCJHZW9zaXRldXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2Vvc2l0ZUAyMDI2MTAxMjA5NDgvcmVsZWFzZS9nZW9zaXRlLmRhdCIsIkxhc3RVcGRhdGVkIjoiMTc5MjMxMDM2MSIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJSb3V0ZU9yZGVyIjoiYmxvY2stcHJveHktZGlyZWN0IiwiRGlyZWN0U2l0ZXMiOlsiZ2Vvc2l0ZTpwcml2YXRlIiwiZ2Vvc2l0ZTpjYXRlZ29yeS1ydSIsImdlb3NpdGU6d2hpdGVsaXN0IiwiZ2Vvc2l0ZTptaWNyb3NvZnQiLCJnZW9zaXRlOmFwcGxlIiwiZ2Vvc2l0ZTplcGljZ2FtZXMiLCJnZW9zaXRlOnJpb3QiLCJnZW9zaXRlOmVzY2FwZWZyb210YXJrb3YiLCJnZW9zaXRlOnN0ZWFtIiwiZ2Vvc2l0ZTp0d2l0Y2giLCJnZW9zaXRlOnBpbnRlcmVzdCIsImdlb3NpdGU6ZmFjZWl0Il0sIkRpcmVjdElwIjpbImdlb2lwOnByaXZhdGUiLCJnZW9pcDpkaXJlY3QiXSwiUHJveHlTaXRlcyI6WyJnZW9zaXRlOmdvb2dsZS1wbGF5IiwiZ2Vvc2l0ZTpnaXRodWIiLCJnZW9zaXRlOnR3aXRjaC1hZHMiLCJnZW9zaXRlOnlvdXR1YmUiLCJnZW9zaXRlOnRlbGVncmFtIl0sIlByb3h5SXAiOltdLCJCbG9ja1NpdGVzIjpbImdlb3NpdGU6d2luLXNweSIsImdlb3NpdGU6dG9ycmVudCIsImdlb3NpdGU6Y2F0ZWdvcnktYWRzIl0sIkJsb2NrSXAiOltdLCJEb21haW5TdHJhdGVneSI6IklQSWZOb25NYXRjaCIsIkZha2VETlMiOiJmYWxzZSJ9">
-  <meta name="theme-color" content="#101827">
-  <title>FoturVPN для Happ</title>
-  <style>
-    :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    body { min-height: 100vh; margin: 0; display: grid; place-items: center; background: radial-gradient(ellipse at top, #203b69, #101827 58%); color: #f8fafc; }
-    main { width: min(90vw, 480px); box-sizing: border-box; padding: 36px; border: 1px solid #ffffff22; border-radius: 24px; background: #ffffff0a; box-shadow: 0 24px 80px #0005; text-align: center; }
-    .mark { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; background: linear-gradient(135deg, #7c9cff, #35d0b1); color: #101827; font-size: 26px; font-weight: 800; }
-    h1 { margin: 20px 0 8px; font-size: 28px; }
-    p { color: #bfcbda; line-height: 1.6; }
-    a { display: inline-block; margin-top: 14px; padding: 13px 20px; border-radius: 12px; background: #f8fafc; color: #101827; font-weight: 700; text-decoration: none; }
-    small { display: block; margin-top: 22px; color: #95a4b8; line-height: 1.5; }
-  </style>
-  <script>window.location.replace("happ://routing/onadd/eyJOYW1lIjoiRm90dXJWUE4iLCJHbG9iYWxQcm94eSI6InRydWUiLCJVc2VDaHVua0ZpbGVzIjoidHJ1ZSIsIlJlbW90ZURucyI6IjguOC44LjgiLCJEb21lc3RpY0RucyI6Ijc3Ljg4LjguOCIsIlJlbW90ZUROU1R5cGUiOiJEb0giLCJSZW1vdGVETlNEb21haW4iOiJodHRwczovLzguOC44LjgvZG5zLXF1ZXJ5IiwiUmVtb3RlRE5TSVAiOiI4LjguOC44IiwiRG9tZXN0aWNETlNUeXBlIjoiRG9IIiwiRG9tZXN0aWNETlNEb21haW4iOiJodHRwczovLzc3Ljg4LjguOC9kbnMtcXVlcnkiLCJEb21lc3RpY0ROU0lQIjoiNzcuODguOC44IiwiR2VvaXB1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9pcEAyMDI2MTAxODA3NTgvcmVsZWFzZS9nZW9pcC5kYXQiLCJHZW9zaXRldXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2Vvc2l0ZUAyMDI2MTAxMjA5NDgvcmVsZWFzZS9nZW9zaXRlLmRhdCIsIkxhc3RVcGRhdGVkIjoiMTc5MjMxMDM2MSIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJSb3V0ZU9yZGVyIjoiYmxvY2stcHJveHktZGlyZWN0IiwiRGlyZWN0U2l0ZXMiOlsiZ2Vvc2l0ZTpwcml2YXRlIiwiZ2Vvc2l0ZTpjYXRlZ29yeS1ydSIsImdlb3NpdGU6d2hpdGVsaXN0IiwiZ2Vvc2l0ZTptaWNyb3NvZnQiLCJnZW9zaXRlOmFwcGxlIiwiZ2Vvc2l0ZTplcGljZ2FtZXMiLCJnZW9zaXRlOnJpb3QiLCJnZW9zaXRlOmVzY2FwZWZyb210YXJrb3YiLCJnZW9zaXRlOnN0ZWFtIiwiZ2Vvc2l0ZTp0d2l0Y2giLCJnZW9zaXRlOnBpbnRlcmVzdCIsImdlb3NpdGU6ZmFjZWl0Il0sIkRpcmVjdElwIjpbImdlb2lwOnByaXZhdGUiLCJnZW9pcDpkaXJlY3QiXSwiUHJveHlTaXRlcyI6WyJnZW9zaXRlOmdvb2dsZS1wbGF5IiwiZ2Vvc2l0ZTpnaXRodWIiLCJnZW9zaXRlOnR3aXRjaC1hZHMiLCJnZW9zaXRlOnlvdXR1YmUiLCJnZW9zaXRlOnRlbGVncmFtIl0sIlByb3h5SXAiOltdLCJCbG9ja1NpdGVzIjpbImdlb3NpdGU6d2luLXNweSIsImdlb3NpdGU6dG9ycmVudCIsImdlb3NpdGU6Y2F0ZWdvcnktYWRzIl0sIkJsb2NrSXAiOltdLCJEb21haW5TdHJhdGVneSI6IklQSWZOb25NYXRjaCIsIkZha2VETlMiOiJmYWxzZSJ9");</script>
-</head>
-<body>
-  <main>
-    <span class="mark">F</span>
-    <h1>FoturVPN · Happ</h1>
-    <p>Открываем готовый профиль маршрутизации <b>DEFAULT</b> в приложении Happ.</p>
-    <a href="happ://routing/onadd/eyJOYW1lIjoiRm90dXJWUE4iLCJHbG9iYWxQcm94eSI6InRydWUiLCJVc2VDaHVua0ZpbGVzIjoidHJ1ZSIsIlJlbW90ZURucyI6IjguOC44LjgiLCJEb21lc3RpY0RucyI6Ijc3Ljg4LjguOCIsIlJlbW90ZUROU1R5cGUiOiJEb0giLCJSZW1vdGVETlNEb21haW4iOiJodHRwczovLzguOC44LjgvZG5zLXF1ZXJ5IiwiUmVtb3RlRE5TSVAiOiI4LjguOC44IiwiRG9tZXN0aWNETlNUeXBlIjoiRG9IIiwiRG9tZXN0aWNETlNEb21haW4iOiJodHRwczovLzc3Ljg4LjguOC9kbnMtcXVlcnkiLCJEb21lc3RpY0ROU0lQIjoiNzcuODguOC44IiwiR2VvaXB1cmwiOiJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvaHlkcmFwb25pcXVlL3Jvc2NvbXZwbi1nZW9pcEAyMDI2MTAxODA3NTgvcmVsZWFzZS9nZW9pcC5kYXQiLCJHZW9zaXRldXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2Vvc2l0ZUAyMDI2MTAxMjA5NDgvcmVsZWFzZS9nZW9zaXRlLmRhdCIsIkxhc3RVcGRhdGVkIjoiMTc5MjMxMDM2MSIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJSb3V0ZU9yZGVyIjoiYmxvY2stcHJveHktZGlyZWN0IiwiRGlyZWN0U2l0ZXMiOlsiZ2Vvc2l0ZTpwcml2YXRlIiwiZ2Vvc2l0ZTpjYXRlZ29yeS1ydSIsImdlb3NpdGU6d2hpdGVsaXN0IiwiZ2Vvc2l0ZTptaWNyb3NvZnQiLCJnZW9zaXRlOmFwcGxlIiwiZ2Vvc2l0ZTplcGljZ2FtZXMiLCJnZW9zaXRlOnJpb3QiLCJnZW9zaXRlOmVzY2FwZWZyb210YXJrb3YiLCJnZW9zaXRlOnN0ZWFtIiwiZ2Vvc2l0ZTp0d2l0Y2giLCJnZW9zaXRlOnBpbnRlcmVzdCIsImdlb3NpdGU6ZmFjZWl0Il0sIkRpcmVjdElwIjpbImdlb2lwOnByaXZhdGUiLCJnZW9pcDpkaXJlY3QiXSwiUHJveHlTaXRlcyI6WyJnZW9zaXRlOmdvb2dsZS1wbGF5IiwiZ2Vvc2l0ZTpnaXRodWIiLCJnZW9zaXRlOnR3aXRjaC1hZHMiLCJnZW9zaXRlOnlvdXR1YmUiLCJnZW9zaXRlOnRlbGVncmFtIl0sIlByb3h5SXAiOltdLCJCbG9ja1NpdGVzIjpbImdlb3NpdGU6d2luLXNweSIsImdlb3NpdGU6dG9ycmVudCIsImdlb3NpdGU6Y2F0ZWdvcnktYWRzIl0sIkJsb2NrSXAiOltdLCJEb21haW5TdHJhdGVneSI6IklQSWZOb25NYXRjaCIsIkZha2VETlMiOiJmYWxzZSJ9">Открыть в Happ</a>
-    <small>Если приложение не открылось, нажмите кнопку ещё раз или откройте страницу на устройстве с установленным Happ.</small>
-  </main>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10131d">
+    <meta name="description" content="Правила маршрутизации FoturVPN.">
+    <title>FoturVPN · маршрутизация для Happ</title>
+    <style>
+      :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #10131d; color: #f5f6fb; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 28px 18px; background: radial-gradient(ellipse at 50% 0%, #252548 0, #10131d 52rem); }
+      main { width: min(100%, 650px); }
+      .brand { display: flex; align-items: center; gap: 13px; margin-bottom: 28px; color: #b9bfd2; font-size: 14px; letter-spacing: .04em; }
+      .mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 13px; background: linear-gradient(145deg, #9d74ff, #6042dc); color: white; font-weight: 800; font-size: 18px; box-shadow: 0 8px 32px #7353ed55; }
+      .card { border: 1px solid #ffffff17; border-radius: 24px; padding: clamp(24px, 6vw, 42px); background: #191c29e8; box-shadow: 0 28px 90px #0005; }
+      .eyebrow { margin: 0 0 12px; color: #a895ff; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+      h1 { margin: 0; font-size: clamp(30px, 7vw, 46px); line-height: 1.08; letter-spacing: -.04em; }
+      .lead { margin: 18px 0 26px; max-width: 52ch; color: #bfc3d2; font-size: 16px; line-height: 1.65; }
+      .actions { display: grid; gap: 11px; }
+      .button { display: flex; justify-content: center; align-items: center; min-height: 54px; padding: 13px 20px; border: 1px solid transparent; border-radius: 13px; text-align: center; text-decoration: none; font-weight: 750; transition: background .15s, border-color .15s, transform .15s; }
+      .button:hover { transform: translateY(-1px); }
+      .primary { background: #6443d6; color: #fff; }
+      .primary:hover { background: #7454e4; }
+      .secondary { border-color: #ffffff24; background: #ffffff08; color: #e1e3ed; }
+      .secondary:hover { border-color: #aaa0d977; background: #ffffff10; }
+      .format { margin: 0; color: #9298ab; font-size: 12px; text-align: center; }
+      .steps { display: grid; gap: 14px; margin-top: 28px; }
+      .step { display: grid; grid-template-columns: 30px 1fr; gap: 12px; align-items: start; color: #c4c8d6; font-size: 14px; line-height: 1.55; }
+      .number { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 9px; background: #292b3b; color: #b9a9ff; font-size: 12px; font-weight: 750; }
+      .step strong { color: #f5f6fb; }
+      .note { margin: 25px 0 0; padding: 14px 16px; border: 1px solid #ffffff12; border-radius: 12px; background: #ffffff05; color: #9fa5b8; font-size: 13px; line-height: 1.55; }
+      footer { margin: 20px 0 0; color: #a6aac1; font-size: 12px; text-align: center; }
+      footer a { color: #aaa0d9; text-decoration: none; }
+      footer a:hover { text-decoration: underline; }
+      small {display:block;margin:10px 0;color:#afb5cb;line-height:1.55} .brand{font-weight:750} a{color:#c6bbff} button{cursor:pointer;background:transparent;font:inherit;width:100%} [hidden]{display:none}
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="brand"><span class="mark" aria-hidden="true">F</span>FOTUR VPN</div>
+      <section class="card" aria-labelledby="title">
+        <p class="eyebrow">Маршрутизация · DEFAULT</p>
+        <h1 id="title">Открыть в Happ</h1>
+        <p class="lead">Подтвердите импорт профиля FoturVPN в Happ. Если автоматический переход заблокирован, нажмите кнопку.</p>
+        <div class="actions">
+          <a class="button primary" id="open" href="happ://routing/onadd/eyJOYW1lIjoiRm90dXJWUE4iLCJHbG9iYWxQcm94eSI6InRydWUiLCJSZW1vdGVEbnMiOiI4LjguOC44IiwiRG9tZXN0aWNEbnMiOiI3Ny44OC44LjgiLCJSZW1vdGVETlNUeXBlIjoiRG9IIiwiUmVtb3RlRE5TRG9tYWluIjoiaHR0cHM6Ly84LjguOC44L2Rucy1xdWVyeSIsIlJlbW90ZUROU0lQIjoiOC44LjguOCIsIkRvbWVzdGljRE5TVHlwZSI6IkRvSCIsIkRvbWVzdGljRE5TRG9tYWluIjoiaHR0cHM6Ly83Ny44OC44LjgvZG5zLXF1ZXJ5IiwiRG9tZXN0aWNETlNJUCI6Ijc3Ljg4LjguOCIsIkRuc0hvc3RzIjp7ImxrZmwyLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE3NSIsImxrbnBkLm5hbG9nLnJ1IjoiMjEzLjI0LjY0LjE4MSJ9LCJSb3V0ZU9yZGVyIjoiYmxvY2stcHJveHktZGlyZWN0IiwiRG9tYWluU3RyYXRlZ3kiOiJJUElmTm9uTWF0Y2giLCJGYWtlRE5TIjoiZmFsc2UiLCJVc2VDaHVua0ZpbGVzIjoidHJ1ZSIsIkdlb2lwdXJsIjoiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL2h5ZHJhcG9uaXF1ZS9yb3Njb212cG4tZ2VvaXBAMjAyNjEyMjcxMDA5L3JlbGVhc2UvZ2VvaXAuZGF0IiwiR2Vvc2l0ZXVybCI6Imh0dHBzOi8vY2RuLmpzZGVsaXZyLm5ldC9naC9oeWRyYXBvbmlxdWUvcm9zY29tdnBuLWdlb3NpdGVAMjAyNjEyMDUwNzE3L3JlbGVhc2UvZ2Vvc2l0ZS5kYXQiLCJEaXJlY3RTaXRlcyI6WyJnZW9zaXRlOnByaXZhdGUiLCJnZW9zaXRlOmNhdGVnb3J5LXJ1IiwiZ2Vvc2l0ZTp3aGl0ZWxpc3QiLCJnZW9zaXRlOm1pY3Jvc29mdCIsImdlb3NpdGU6YXBwbGUiLCJnZW9zaXRlOmVwaWNnYW1lcyIsImdlb3NpdGU6cmlvdCIsImdlb3NpdGU6ZXNjYXBlZnJvbXRhcmtvdiIsImdlb3NpdGU6c3RlYW0iLCJnZW9zaXRlOnR3aXRjaCIsImdlb3NpdGU6cGludGVyZXN0IiwiZ2Vvc2l0ZTpmYWNlaXQiXSwiRGlyZWN0SXAiOlsiZ2VvaXA6cHJpdmF0ZSIsImdlb2lwOmRpcmVjdCJdLCJQcm94eVNpdGVzIjpbImdlb3NpdGU6Z29vZ2xlLXBsYXkiLCJnZW9zaXRlOmdpdGh1YiIsImdlb3NpdGU6dHdpdGNoLWFkcyIsImdlb3NpdGU6eW91dHViZSIsImdlb3NpdGU6dGVsZWdyYW0iLCJkb21haW46aGFwcC1saW5rLXR3by52ZXJjZWwuYXBwIiwiZG9tYWluOm10YWxrNC5nb29nbGUuY29tIiwicmVnZXhwOl5hbHRbMS04XS1tdGFsa1xcLmdvb2dsZVxcLmNvbSQiLCJkb21haW46ZmNtLmdvb2dsZWFwaXMuY29tIl0sIlByb3h5SXAiOltdLCJCbG9ja1NpdGVzIjpbImdlb3NpdGU6dG9ycmVudCIsImdlb3NpdGU6Y2F0ZWdvcnktYWRzIiwiZG9tYWluOnRlbGVtZXRyeS5taWNyb3NvZnQuY29tIiwiZG9tYWluOnZvcnRleC5kYXRhLm1pY3Jvc29mdC5jb20iLCJkb21haW46dm9ydGV4LXdpbi5kYXRhLm1pY3Jvc29mdC5jb20iLCJkb21haW46ZXZlbnRzLmRhdGEubWljcm9zb2Z0LmNvbSIsImRvbWFpbjpicm93c2VyLmV2ZW50cy5kYXRhLm1zbi5jb20iLCJkb21haW46YnJvd3Nlci5waXBlLmFyaWEubWljcm9zb2Z0LmNvbSIsImRvbWFpbjptb2JpbGUucGlwZS5hcmlhLm1pY3Jvc29mdC5jb20iLCJkb21haW46d2F0c29uLm1pY3Jvc29mdC5jb20iLCJkb21haW46d2F0c29uLmxpdmUuY29tIiwiZG9tYWluOnNxbS50ZWxlbWV0cnkubWljcm9zb2Z0LmNvbS5uc2F0Yy5uZXQiLCJkb21haW46YWRzLm1zbi5jb20iLCJkb21haW46YWRzMS5tc24uY29tIiwiZG9tYWluOmxpdmUucmFkcy5tc24uY29tIl0sIkJsb2NrSXAiOltdLCJMYXN0VXBkYXRlZCI6IjE3OTgzNzY5NjkifQ==">Открыть Happ</a>
+          <button type="button" class="button secondary" id="copy" hidden>Скопировать ссылку для импорта</button>
+          <small id="status" role="status">При необходимости откройте страницу в Safari или Chrome.</small>
+        </div>
+        <p class="note">Российские сервисы из списка открываются напрямую. YouTube, Telegram и GitHub идут через VPN. Для подключения нужна действующая подписка FoturVPN.</p>
+      </section>
+      <footer>FoturVPN · <a href="https://fotur.gitbook.io/fotur-vpn/marshrutizaciya">Инструкция</a> · <a href="https://github.com/Woonze/foturvpn-routing">Правила на GitHub</a></footer>
+    </main>
+    <script>
+      const openLink = document.getElementById('open')
+      const target = document.getElementById('open')
+      const statusText = document.getElementById('status')
+      async function start() {
+        target.hidden = true
+        try {
+          const result = await fetch('/DEFAULT.JSON', {signal: AbortSignal.timeout(7000)})
+          if (!result.ok) throw Error()
+          const profile = await result.json()
+          if (profile.Name !== 'FoturVPN' || !profile.LastUpdated) throw Error()
+          const bytes = new TextEncoder().encode(JSON.stringify(profile))
+          target.href = 'happ://routing/onadd/' + btoa(String.fromCharCode(...bytes))
+          statusText.textContent = (result.headers.get('X-Fotur-Source') === 'fallback' ? 'Резервная версия от ' : 'Профиль от ') + new Date(Number(profile.LastUpdated) * 1000).toLocaleDateString('ru-RU')
+        } catch {
+          statusText.textContent = 'Доступна резервная копия. Позже откройте страницу ещё раз для обновления.'
+        }
+        target.hidden = false
+        const copy = document.getElementById('copy')
+        copy.hidden = false
+        copy.onclick = async () => {
+          try { await navigator.clipboard.writeText(target.getAttribute('href')); copy.textContent = 'Ссылка скопирована' }
+          catch { statusText.textContent = 'Удерживайте кнопку открытия и выберите «Скопировать ссылку».' }
+        }
+        location.replace(target.getAttribute('href'))
+      }
+      start()
+    </script>
+  </body>
 </html>

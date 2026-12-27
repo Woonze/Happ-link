@@ -1,0 +1,23 @@
+{
+  "rewrites": [
+    {
+      "source": "/DEFAULT.JSON",
+      "destination": "/api/profile"
+    },
+    {
+      "source": "/ip",
+      "destination": "/api/ip"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}
